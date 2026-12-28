@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكتب والتصنيفات | مكتبة اقرأ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><div class="container header-content"><a class="logo" href="index.html">مكتبة اقرأ</a><nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="books.html" class="active" aria-current="page">الكتب والتصنيفات</a><a href="details.html">تفاصيل الكتاب</a><a href="contact.html">تواصل معنا</a></nav></div></header>
+    <main>
+        <section class="container section">
+            <h1>الكتب والتصنيفات</h1>
+            <p class="intro">ابحث عن كتاب بالاسم أو المؤلف، أو اختر التصنيف المناسب لك.</p>
+            <div class="filters">
+                <div class="field"><label for="search">البحث</label><input id="search" type="search" placeholder="مثال: الجاحظ"></div>
+                <div class="field"><label for="category">التصنيف</label><select id="category"><option value="all">جميع التصنيفات</option><option value="أدب">الأدب</option><option value="تاريخ">التاريخ</option><option value="فكر">الفكر</option></select></div>
+                <button id="reset" class="button secondary" type="button">مسح البحث</button>
+            </div>
+            <p id="results" aria-live="polite">عدد الكتب: 6</p>
+            <div class="book-grid" id="book-list">
+                <article class="book-card" data-category="أدب">
+    <div class="book-cover"><img src="images/al-ayyam.jpg" alt="رسم توضيحي مستوحى من كتاب الأيام" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>الأيام</h3>
+        <p>طه حسين — أدب</p>
+        <a class="button secondary" href="details.html?book=1">عرض التفاصيل</a>
+    </div>
+</article><article class="book-card" data-category="أدب">
+    <div class="book-cover"><img src="images/kalila-wa-dimna.jpg" alt="رسم توضيحي مستوحى من كتاب كليلة ودمنة" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>كليلة ودمنة</h3>
+        <p>عبد الله بن المقفع — أدب</p>
+        <a class="button secondary" href="details.html?book=2">عرض التفاصيل</a>
+    </div>
+</article><article class="book-card" data-category="أدب">
+    <div class="book-cover"><img src="images/al-bukhala.jpg" alt="رسم توضيحي مستوحى من كتاب البخلاء" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>البخلاء</h3>
+        <p>الجاحظ — أدب</p>
+        <a class="button secondary" href="details.html?book=3">عرض التفاصيل</a>
+    </div>
+</article><article class="book-card" data-category="تاريخ">
+    <div class="book-cover"><img src="images/ibn-khaldun.jpg" alt="رسم توضيحي مستوحى من كتاب مقدمة ابن خلدون" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>مقدمة ابن خلدون</h3>
+        <p>ابن خلدون — تاريخ</p>
+        <a class="button secondary" href="details.html?book=4">عرض التفاصيل</a>
+    </div>
+</article><article class="book-card" data-category="تاريخ">
+    <div class="book-cover"><img src="images/ibn-battuta.jpg" alt="رسم توضيحي مستوحى من كتاب رحلة ابن بطوطة" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>رحلة ابن بطوطة</h3>
+        <p>ابن بطوطة — تاريخ</p>
+        <a class="button secondary" href="details.html?book=5">عرض التفاصيل</a>
+    </div>
+</article><article class="book-card" data-category="فكر">
+    <div class="book-cover"><img src="images/hayy-ibn-yaqzan.jpg" alt="رسم توضيحي مستوحى من كتاب حي بن يقظان" width="480" height="720" loading="lazy"></div>
+    <div class="book-info">
+        <h3>حي بن يقظان</h3>
+        <p>ابن طفيل — فكر</p>
+        <a class="button secondary" href="details.html?book=6">عرض التفاصيل</a>
+    </div>
+</article>
+            </div>
+            <p id="empty" class="notice hidden">لا توجد كتب مطابقة للبحث.</p>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="container"><p>مكتبة اقرأ | مشروع مادة تصميم وإدارة ويب 1</p><p>إعداد الطالب: عبد الرحمن محمد احمد ابو موسى — الرقم الجامعي: 1301214748</p></div></footer>
+</body>
+</html>
